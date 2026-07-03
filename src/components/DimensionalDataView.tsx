@@ -1,7 +1,7 @@
 import { memo, type ReactNode } from 'react'
 import { type SchoolYear, type DisaggregatedDatum } from '../retention.ts'
 import { StackedBarChart, StackedBarChartLegend } from './charts/StackedBarChart.tsx'
-import { YearSelect } from './controls/YearSelect.tsx'
+import { YearSelect } from './controls'
 import { InterpretationBox } from './InterpretationBox.tsx'
 
 export type LegendItem = {

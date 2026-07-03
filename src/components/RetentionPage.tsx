@@ -12,7 +12,7 @@ import {
 import { generateBarChartFindings } from '../utils/findingsGenerator.ts'
 import { COMMON_STYLES } from '../config/chartConfig.ts'
 import { BarPlot } from './charts/BarPlot.tsx'
-import { YearSelect } from './controls/YearSelect.tsx'
+import { YearSelect } from './controls'
 import { InterpretationBox } from './InterpretationBox.tsx'
 
 type RetentionViewProps = {
