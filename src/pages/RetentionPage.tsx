@@ -11,9 +11,9 @@ import {
 } from '../retention.ts'
 import { generateBarChartFindings } from '../utils/findingsGenerator.ts'
 import { COMMON_STYLES } from '../config/chartConfig.ts'
-import { BarPlot } from './charts/BarPlot.tsx'
-import { YearSelect } from './controls'
-import { InterpretationBox } from './InterpretationBox.tsx'
+import { BarPlot } from '../components/charts/BarPlot.tsx'
+import { YearSelect } from '../components/controls'
+import { InterpretationBox } from '../components/InterpretationBox.tsx'
 
 type RetentionViewProps = {
   selectedYear: SchoolYear

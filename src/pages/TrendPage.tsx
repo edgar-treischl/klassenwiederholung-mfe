@@ -1,8 +1,8 @@
 import { memo, useState } from 'react'
 import { SCHOOL_YEARS, getTimeSeriesData, type SchoolType, type RetentionDatum } from '../retention.ts'
-import { LineChart, LineChartLegend } from './charts/LineChart.tsx'
-import { SelectIcon } from './icons/SelectIcon.tsx'
-import { InterpretationBox } from './InterpretationBox.tsx'
+import { LineChart, LineChartLegend } from '../components/charts/LineChart.tsx'
+import { SelectIcon } from '../components/icons/SelectIcon.tsx'
+import { InterpretationBox } from '../components/InterpretationBox.tsx'
 
 function TrendViewComponent() {
   const allYearsAvailable = SCHOOL_YEARS.map(sy => parseInt(sy.split('/')[0])).sort((a, b) => a - b)

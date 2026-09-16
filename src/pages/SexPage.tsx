@@ -5,7 +5,7 @@ import {
 } from '../retention.ts'
 import { GENDER_LEGEND_ITEMS } from '../config/chartConfig.ts'
 import { SEX_INTERPRETATION } from '../config/interpretationContent.tsx'
-import { DimensionalDataView } from './DimensionalDataView.tsx'
+import { DimensionalDataView } from '../components/DimensionalDataView.tsx'
 
 type SexViewProps = {
   selectedYear: SchoolYear

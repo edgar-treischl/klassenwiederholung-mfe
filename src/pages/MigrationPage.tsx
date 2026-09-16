@@ -5,7 +5,7 @@ import {
 } from '../retention.ts'
 import { CITIZENSHIP_LEGEND_ITEMS } from '../config/chartConfig.ts'
 import { MIGRATION_INTERPRETATION } from '../config/interpretationContent.tsx'
-import { DimensionalDataView } from './DimensionalDataView.tsx'
+import { DimensionalDataView } from '../components/DimensionalDataView.tsx'
 
 type MigrationViewProps = {
   selectedYear: SchoolYear

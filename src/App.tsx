@@ -1,10 +1,10 @@
 import { useState } from 'react'
-import { RetentionView } from './components/RetentionPage.tsx'
-import { TrendView } from './components/TrendPage.tsx'
-import { HeroView } from './components/HeroPage.tsx'
-import { InfoView } from './components/InfoPage.tsx'
-import { SexView } from './components/SexPage.tsx'
-import { MigrationView } from './components/MigrationPage.tsx'
+import { RetentionView } from './pages/RetentionPage.tsx'
+import { TrendView } from './pages/TrendPage.tsx'
+import { HeroView } from './pages/HeroPage.tsx'
+import { InfoView } from './pages/InfoPage.tsx'
+import { SexView } from './pages/SexPage.tsx'
+import { MigrationView } from './pages/MigrationPage.tsx'
 import { ErrorBoundary } from './components/ErrorBoundary.tsx'
 import {
   SCHOOL_YEARS,
