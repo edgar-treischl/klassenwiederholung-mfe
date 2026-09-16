@@ -4,36 +4,43 @@ import heroSvg from '../assets/hero.svg?raw';
 function HeroViewComponent() {
   return (
     <div className="class-retention-mfe__hero-container">
-      <div className="class-retention-mfe__hero-content">
-        <div className="class-retention-mfe__hero-text">
-          <p className="class-retention-mfe__eyebrow">Bayerns Schulen in Zahlen</p>
-          <h1>
-            <span className="class-retention-mfe__hero-highlight">Klassenwiederholungen in Bayern</span>
+      <div className="class-retention-mfe__hero-grid">
+        {/* Left: Logo/Image */}
+        <div className="class-retention-mfe__hero-left">
+          <div className="class-retention-mfe__hero-logo-wrapper">
+            <div dangerouslySetInnerHTML={{ __html: heroSvg }} />
+          </div>
+          <p className="class-retention-mfe__hero-tagline">Bayerns Schulen in Zahlen</p>
+        </div>
+
+        {/* Right: Text & CTA */}
+        <div className="class-retention-mfe__hero-right">
+          <h1 className="class-retention-mfe__hero-title">
+            Klassenwiederholungen in Bayern
           </h1>
-          <p>
-            Klassenwiederholungen geben einen wichtigen Einblick in den schulischen Erfolg und zeigen, wo Lernschwierigkeiten entstehen. 
+          
+          <p className="class-retention-mfe__hero-primary">
+            Klassenwiederholungen geben einen wichtigen Einblick in den schulischen Erfolg und zeigen, wo Lernschwierigkeiten entstehen.
           </p>
-          <p>
+
+          <p className="class-retention-mfe__hero-secondary">
             In dieser App können Sie die Entwicklung der Wiederholungsquoten in Bayern über die Jahre 2018 bis 2024 erkunden.
           </p>
 
           <div className="class-retention-mfe__hero-features">
-            <div className="class-retention-mfe__feature">
+            <div className="class-retention-mfe__hero-feature">
               <strong>Wiederholungsquoten</strong>
-              <p>Quer- und Längsschnitt (2018 bis 2024)</p>
+              <span>Quer- und Längsschnitt (2018 bis 2024)</span>
             </div>
-            <div className="class-retention-mfe__feature">
+            <div className="class-retention-mfe__hero-feature">
               <strong>Ergebnisse nach</strong>
-              <p>Geschlecht & Migrationshintergrund</p>
+              <span>Geschlecht & Migrationshintergrund</span>
             </div>
-            <div className="class-retention-mfe__feature">
+            <div className="class-retention-mfe__hero-feature">
               <strong>Quelle</strong>
-              <p>Bayerns Schulen in Zahlen (LfStat) </p>
+              <span>Bayerns Schulen in Zahlen (LfStat)</span>
             </div>
           </div>
-        </div>
-        <div className="class-retention-mfe__hero-image">
-          <div dangerouslySetInnerHTML={{ __html: heroSvg }} />
         </div>
       </div>
     </div>
